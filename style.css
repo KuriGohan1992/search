@@ -43,6 +43,19 @@ body {
   margin-top: 18vh;
 }
 
+.images-main {
+  position: relative;
+}
+
+h6 {
+  color: #4285f4;
+  font: 16px/16px Arial, sans-serif;
+  position: absolute;
+  left: 215px;
+  top: 36px;
+  white-space: nowrap;
+}
+
 form {
   display: flex;
   flex-direction: column;
